@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Pre-Matricula IPEC Santo Domingo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Formulario de Pre-Matricula</h1>
+    <h2>Centro Educativo de IPEC Santo Domingo</h2>
+
+    <div class="contenedor">
+
+        <form id="formulario">
+
+            <fieldset>
+                <legend>Datos del Estudiante</legend>
+
+                <label>Nombre Completo:</label>
+                <input type="text" required>
+
+                <label>Edad:</label>
+                <input type="number" min="1">
+
+                <label>Nacionalidad:</label>
+                <select id="Nacionalidad">
+                    <option>Costarricense</option>
+                    <option>Nicaragüense</option>
+                    <option>Panameño</option>
+                    <option>Colombiano</option>
+                    <option>Argentino</option>
+                </select>
+
+                <label>Género:</label>
+                <select>
+                    <option>Masculino</option>
+                    <option>Femenino</option>
+                    <option>No binario</option>
+                </select>
+
+                <label>Fecha de Nacimiento:</label>
+                <input type="date">
+
+                <label>Dirección Exacta:</label>
+                <textarea rows="3"></textarea>
+
+                <label>Teléfono:</label>
+                <input type="tel">
+
+                <label>Correo Electrónico:</label>
+                <input type="email">
+            </fieldset>
+
+            <div id="encargados-container">
+
+                <fieldset class="encargado">
+                    <legend>Datos del Encargado Legal</legend>
+
+                    <label>Nombre Completo:</label>
+                    <input type="text">
+
+                    <label>Edad:</label>
+                    <input type="number">
+
+                    <label>Nacionalidad:</label>
+                    <select id="Nacionalidad">
+                        <option>Costarricense</option>
+                        <option>Nicaragüense</option>
+                        <option>Panameño</option>
+                        <option>Colombiano</option>
+                        <option>Argentino</option>
+                    </select>
+
+                    <label>Teléfono:</label>
+                    <input type="tel">
+
+                    <label>Grado de Escolaridad:</label>
+                    <select>
+                        <option>Colegio incompleto</option>
+                        <option>Bachillerato en Educación Media</option>
+                        <option>Técnico en Educación Media</option>
+                        <option>Bachillerato Universitario</option>
+                        <option>Licenciatura</option>
+                    </select>
+
+                    <label>Correo Electrónico:</label>
+                    <input type="email">
+                </fieldset>
+
+            </div>
+
+            <button type="button" id="agregarEncargado">
+                Agregar más encargados
+            </button>
+
+            <fieldset>
+                <legend>Formación Académica</legend>
+
+                <label>Centro Educativo de Procedencia:</label>
+                <input type="text">
+
+                <label>¿Ha repetido algún grado?</label>
+
+                <div class="radio-group">
+                    <input type="radio" name="repite" value="Si"> Sí
+                    <input type="radio" name="repite" value="No"> No
+                </div>
+
+                <label>Indique:</label>
+                <textarea rows="3"></textarea>
+            </fieldset>
+
+            <fieldset>
+                <legend>Modalidad a Matricular</legend>
+
+                <label>Plan de Estudio:</label>
+                <select>
+                    <option>I Nivel (Primaria)</option>
+                    <option>II Nivel (Séptimo, Octavo y Noveno)</option>
+                    <option>III Nivel (Décimo y Undécimo)</option>
+                </select>
+
+                <label>Especialidad Técnica:</label>
+                <select>
+                    <option>Desarrollo Web</option>
+                    <option>Salud Ocupacional</option>
+                    <option>Secretariado Ejecutivo</option>
+                    <option>Administración, Logística y Distribución</option>
+                    <option>Contabilidad y Finanzas</option>
+                    <option>Ejecutivo Comercial y Servicio al Cliente</option>
+                </select>
+
+                <label>Cursos Libres:</label>
+                <select>
+                    <option>Taller de Música</option>
+                    <option>Corte y Confección</option>
+                    <option>Computación</option>
+                    <option>Preparación de Bebidas</option>
+                    <option>Montajes Eléctricos</option>
+                    <option>Elaboración de Confites</option>
+                    <option>Taller de Pintura</option>
+                    <option>Alta Costura</option>
+                    <option>Inglés Conversacional</option>
+                    <option>Confección de Accesorios</option>
+                </select>
+            </fieldset>
+
+            <fieldset>
+                <legend>Información Adicional</legend>
+
+                <label>Adjuntar Documentos:</label>
+                <input type="file">
+
+                <label>Nivel de Urgencia:</label>
+                <select>
+                    <option>Baja</option>
+                    <option>Media</option>
+                    <option>Alta</option>
+                </select>
+
+                <label>Detalle de la Solicitud:</label>
+                <textarea rows="5"></textarea>
+            </fieldset>
+
+            <div class="botones">
+                <button type="submit">Enviar Formulario</button>
+                <button type="reset">Limpiar Formulario</button>
+            </div>
+
+        </form>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
